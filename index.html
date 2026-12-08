@@ -2,19 +2,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Para maayos basahin ng browser yung text at special characters. -->
     <meta charset="UTF-8">
+    <!-- Para mag-adjust yung layout sa phone, tablet, at computer. -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="My journey as a Computer Science student from first year to OJT.">
     <title>My Journey | Zydrin Carl G. Sabay</title>
+    <!-- Dito kinukuha yung design at ayos ng buong website. -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Navigation -->
+    <!-- NAVIGATION: Ito yung menu sa taas para madaling lumipat sa bawat part ng website. -->
     <header class="header">
         <nav class="navbar">
             <a href="#home" class="logo">MyJourney<span>.</span></a>
 
+            <!-- Button ito para buksan o isara yung menu kapag maliit ang screen. -->
             <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
                 ☰
             </button>
@@ -28,14 +32,15 @@
                 <li><a href="#contact">Contact</a></li>
             </ul>
 
-            <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">
+            <!-- Pangpalit ng light mode at dark mode yung button na ito. -->
+           <!--  <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">
                 🌙
-            </button>
+            </button> -->
         </nav>
     </header>
 
     <main>
-        <!-- Home Section -->
+        <!-- HOME: Ito yung unang makikita ng visitor, kasama yung intro ng blog. -->
         <section id="home" class="hero">
             <div class="hero-content">
                 <p class="eyebrow">MY COLLEGE JOURNEY</p>
@@ -49,7 +54,7 @@
             </div>
         </section>
 
-        <!-- Journey Section -->
+        <!-- MY JOURNEY: Dito nakaayos yung mga post tungkol sa bawat year sa college. -->
         <section id="journey" class="section">
             <div class="section-heading">
                 <p class="eyebrow">THE BEGINNING</p>
@@ -60,7 +65,7 @@
                 </p>
             </div>
 
-            <!-- Search -->
+            <!-- SEARCH: Dito puwedeng mag-type ng keyword para hanapin yung gustong blog post. -->
             <div class="search-container">
                 <input
                     type="text"
@@ -70,9 +75,10 @@
                 >
             </div>
 
+            <!-- Lahat ng college blog cards ay nasa loob ng container na ito. Yung id na blogGrid ginagamit ng JavaScript para ma-filter ang posts. -->
             <div class="blog-grid" id="blogGrid">
 
-                <!-- First Year -->
+                <!-- FIRST YEAR: Mga post tungkol sa unang taon at pag-adjust sa college. -->
                 <article class="blog-card" data-search="first year beginner college programming introduction">
                     <div class="card-image">
                         <img src="img/zydrin2.jpg" alt="First year college experience">
@@ -115,7 +121,7 @@
                     </div>
                 </article>
 
-                <!-- Second Year -->
+                <!-- SECOND YEAR: Mga post tungkol sa pag-improve sa coding at paggawa ng projects. -->
                 <article class="blog-card" data-search="second year programming coding development">
                     <div class="card-content">
                         <span class="year-label">SECOND YEAR</span>
@@ -151,7 +157,7 @@
                     </div>
                 </article>
 
-                <!-- Third Year -->
+                <!-- THIRD YEAR: Mga post tungkol sa mas advanced na lessons at teamwork. -->
                 <article class="blog-card" data-search="third year advanced programming systems development">
                     <div class="card-image">
                         <img src="img/zydrin4.jpg" alt="Third year programming activity">
@@ -191,7 +197,7 @@
                     </div>
                 </article>
 
-                <!-- Fourth Year -->
+                <!-- FOURTH YEAR: Mga post tungkol sa paghahanda sa future at career. -->
                 <article class="blog-card" data-search="fourth year preparation graduation career future">
                     <div class="card-content">
                         <span class="year-label">FOURTH YEAR</span>
@@ -230,12 +236,13 @@
 
             </div>
 
+            <!-- Lalabas lang itong message kapag walang post na tugma sa hinanap. JavaScript ang bahala magpakita nito. -->
             <p id="noResults" class="no-results" hidden>
                 No matching blog posts found.
             </p>
         </section>
 
-        <!-- OJT Section -->
+        <!-- OJT: Dito makikita yung mga experience at natutunan habang nag-OJT. -->
         <section id="ojt" class="section alternate-section">
             <div class="section-heading">
                 <p class="eyebrow">REAL-WORLD EXPERIENCE</p>
@@ -311,7 +318,7 @@
             </div>
         </section>
 
-        <!-- Reflection Section -->
+        <!-- REFLECTION: Personal na pagninilay tungkol sa buong college journey. -->
         <section id="reflection" class="section">
             <div class="section-heading">
                 <p class="eyebrow">PERSONAL GROWTH</p>
@@ -351,7 +358,7 @@
             </div>
         </section>
 
-        <!-- About Section -->
+        <!-- ABOUT ME: Dito nakalagay yung short introduction at basic details tungkol sa gumawa ng blog. -->
         <section id="about" class="section alternate-section">
             <div class="section-heading">
                 <p class="eyebrow">GET TO KNOW ME</p>
@@ -396,7 +403,7 @@
             </div>
         </section>
 
-        <!-- Contact Section -->
+        <!-- CONTACT: Dito makikita yung contact details at form para mag-iwan ng message. -->
         <section id="contact" class="section">
             <div class="section-heading">
                 <p class="eyebrow">LET'S CONNECT</p>
@@ -431,7 +438,9 @@
                     </div>
                 </div>
 
+                <!-- CONTACT FORM: Kinukuha nito yung name, email, at message ng visitor. Yung id nito ang ginagamit ng JavaScript para i-check yung fields at magpakita ng confirmation. -->
                 <form id="contactForm" class="contact-form">
+                    <!-- Input para ilagay ng visitor yung pangalan niya. -->
                     <label for="name">Your Name</label>
                     <input
                         type="text"
@@ -441,6 +450,7 @@
                         required
                     >
 
+                    <!-- Input para ilagay yung email address niya. -->
                     <label for="email">Your Email</label>
                     <input
                         type="email"
@@ -450,6 +460,7 @@
                         required
                     >
 
+                    <!-- Textarea ito kasi puwedeng mas mahaba yung message na ita-type. -->
                     <label for="message">Your Message</label>
                     <textarea
                         id="message"
@@ -459,6 +470,7 @@
                         required
                     ></textarea>
 
+                    <!-- Pag pinindot ito, JavaScript ang magha-handle ng form at magpapakita ng confirmation. Demo lang ito at hindi pa talaga nagpapadala ng email. -->
                     <button type="submit" class="btn">Send Message</button>
 
                     <p id="formMessage" class="form-message" aria-live="polite"></p>
@@ -468,7 +480,7 @@
 
     </main>
 
-    <!-- Footer -->
+    <!-- FOOTER: Ito yung pinakababa ng page kung saan nakalagay yung copyright at project title. -->
     <footer class="footer">
         <p>
             &copy; <span id="currentYear"></span>
@@ -477,10 +489,12 @@
         <p>My College Journey | Software Engineering 1</p>
     </footer>
 
+    <!-- Lalabas itong button kapag nag-scroll pababa. Pag pinindot, ibabalik ka sa pinakataas ng page. -->
     <button id="backToTop" class="back-to-top" aria-label="Back to top">
         ↑
     </button>
 
+    <!-- Kinokonekta nito yung JavaScript file para gumana yung menu, dark mode, search, form, at back-to-top button. -->
     <script src="script.js"></script>
 </body>
 </html>
